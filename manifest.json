@@ -1,0 +1,111 @@
+{
+  "title": "From Promise to Practice, Volume II (2027-2035) - Replication Datasets",
+  "author": "Dr Syed Muntasir Mamun",
+  "orcid": "0000-0001-6845-2853",
+  "volume_i_doi": "10.5281/zenodo.24857987",
+  "audit_cutoff": "2026-12-11 (Asia/Dhaka)",
+  "dirichlet_rank_stability_5000_draws": {
+    "epi_mean_kendall_tau": 0.9816,
+    "epi_p5_kendall_tau": 0.8095,
+    "evi_mean_kendall_tau": 0.9838,
+    "evi_p5_kendall_tau": 0.9048
+  },
+  "files": [
+    {
+      "file": "data/01_oxford_insights_gari_2025.csv",
+      "rows": 8,
+      "cols": 11,
+      "sha256": "3102339c6d548129fc92fb6080e3334044576cbde88e86e1f03566fe2c215c74"
+    },
+    {
+      "file": "data/02a_wbg_saeu2026_cloud_gpu.csv",
+      "rows": 5,
+      "cols": 8,
+      "sha256": "f9a5848f657fb93e99341d0ee1be06315da3870e1da7018bf30065ac8ec79e95"
+    },
+    {
+      "file": "data/02b_wbes_ai_india_vs_us_2026.csv",
+      "rows": 7,
+      "cols": 3,
+      "sha256": "b198e1df3cc80f9253da04a0e3ed8db6bc386f69de8d7e32cfcd058d82108fc8"
+    },
+    {
+      "file": "data/03_workstream1_wbes_ai_sampling.csv",
+      "rows": 6,
+      "cols": 10,
+      "sha256": "55be21fe94a7bae0436195273f4c0fee8b459d9f945e903a10d259baf464a7af"
+    },
+    {
+      "file": "data/04_workstream3_epi_evi_q4_2026.csv",
+      "rows": 7,
+      "cols": 13,
+      "sha256": "b041dd61cab651362eede3fa0608b37e57a3cc69cd1ad3b1d8d75efb9ee580fc"
+    },
+    {
+      "file": "data/05a_spectral_institutional_networks.csv",
+      "rows": 7,
+      "cols": 7,
+      "sha256": "8d2c8774e448ce453ed9bb0be97c8ce77e513947603a0e4afd22eeb9ab86852e"
+    },
+    {
+      "file": "data/05b_bangladesh_sheaf_obstruction_edges.csv",
+      "rows": 7,
+      "cols": 6,
+      "sha256": "57ce6c01fdd1c02174d642d4905c8ca35d76e6ccb7e3ed24896c287ac0c8fb46"
+    },
+    {
+      "file": "data/05c_bangladesh_sheaf_obstruction_sweep.csv",
+      "rows": 6,
+      "cols": 6,
+      "sha256": "77ec1b96fe0d269f6d1607ce429245690f07d23b7dd82abf3101fac819e77fe0"
+    },
+    {
+      "file": "data/06_bbin_12month_hydro_compute_dispatch.csv",
+      "rows": 12,
+      "cols": 8,
+      "sha256": "d9c71d3e3a77c2b53dad1b93acab26f9367f52679d6d0417f244ff036c65c61b"
+    },
+    {
+      "file": "data/07_bsaif_correlated_mc_summary.csv",
+      "rows": 4,
+      "cols": 9,
+      "sha256": "b480fb19ee7e3547295e4fa7db14e2a3f80e53d13b236ca93ffe7221d0d156f5"
+    },
+    {
+      "file": "data/08_debt_for_compute_swaps_dec2026.csv",
+      "rows": 3,
+      "cols": 14,
+      "sha256": "72690843a4557a32cbe7442aebdaeab39c9841b0c3294f7fde98e114fda999fb"
+    },
+    {
+      "file": "data/09_south_asia_token_tax_fx_sim.csv",
+      "rows": 10,
+      "cols": 8,
+      "sha256": "b90d68a46c7dafaa1e97b63fae3cf218da1324bd2f62f151ed907e27273d21dc"
+    },
+    {
+      "file": "data/10_workstream5_sw_crt_power.csv",
+      "rows": 4,
+      "cols": 8,
+      "sha256": "64fe87d2aba99882e8e6f55a672640d04ec531f9bcf90e041f4deacd2e99477a"
+    },
+    {
+      "file": "data/11a_agent_reliability_curves.csv",
+      "rows": 35,
+      "cols": 4,
+      "sha256": "22e836380f3f7e5a8efe4cb01effd412570a3a1755ac2aef0910cf013ad32778"
+    },
+    {
+      "file": "data/11b_fisher_rao_welfare_drift.csv",
+      "rows": 4,
+      "cols": 6,
+      "sha256": "8df35b357b91e3c2e0ac153dfa07bfc430b3daa0c47671984981b15a10a7b53b"
+    },
+    {
+      "file": "data/11c_hill_semantic_diversity.csv",
+      "rows": 4,
+      "cols": 5,
+      "sha256": "d6b793c065a943ee2997d01e0f73f0ccd7dc990ec3af7f2ce63068318715cb8e"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+regime,annual_ds_musd,mean_dscr,median_dscr,p5_dscr,p1_dscr,prob_breach_120_pct,prob_default_100_pct,mean_equity_yield_pct
+Regime_1_Unhedged_10MW,21.54,1.13,1.14,0.45,0.22,55.33,36.61,3.7
+Regime_2_Vol1_Baseline_10MW,21.54,1.25,1.27,0.61,0.4,43.1,25.65,7.1
+Regime_3A_Vol2_Hardened_10MW,18.42,1.96,1.97,1.4,1.2,1.0,0.06,19.7
+Regime_3B_Vol2_Phase1_2MW,2.61,2.92,2.93,2.08,1.8,0.0,0.0,37.1

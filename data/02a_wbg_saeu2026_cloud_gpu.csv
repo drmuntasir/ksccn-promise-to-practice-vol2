@@ -1,0 +1,6 @@
+region_group,local_cloud_share_pct,provider_usa_pct,provider_chn_pct,provider_jpn_pct,provider_others_pct,gpu_clusters_2025,gpu_clusters_per_million
+USA,80.0,80.4,0.9,1.9,16.7,213,0.64
+CHN,64.0,21.1,63.9,0.5,14.6,253,0.18
+Other_AEs,18.0,62.2,3.8,11.3,22.8,182,0.25
+Other_EMDEs,7.0,63.3,8.3,3.8,24.6,196,0.05
+SAR,4.0,78.8,0.8,1.0,19.4,18,0.01

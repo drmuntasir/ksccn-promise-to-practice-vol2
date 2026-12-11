@@ -1,0 +1,8 @@
+country,epi_export_scale,epi_ai_readiness,epi_local_ecosystem,epi_dpi_trade_rails,evi_foreign_api_dep,evi_token_tax,evi_fx_debt_stress,evi_switching_lockin,epi_composite,evi_composite,sovereign_ratio_epi_evi,quadrant
+India,88.0,66.55,86.0,90.0,48.0,38.0,42.0,44.0,82.54,43.2,1.91,Q1: Sovereign-Compatible
+Bangladesh,42.0,48.37,34.0,68.0,84.0,48.0,68.0,78.0,46.79,69.8,0.67,Q4: Systemic Subordination
+Sri Lanka,52.0,45.6,42.0,55.0,82.0,68.0,86.0,74.0,48.5,77.9,0.62,Q4: Systemic Subordination
+Pakistan,66.0,45.38,46.0,52.0,80.0,46.0,82.0,76.0,53.04,71.2,0.74,Q2: Fragile/API-Dependent
+Nepal,40.0,38.5,28.0,45.0,88.0,44.0,54.0,82.0,37.62,67.3,0.56,Q4: Systemic Subordination
+Bhutan,22.0,39.38,24.0,62.0,86.0,88.0,74.0,76.0,34.84,81.5,0.43,Q4: Systemic Subordination
+Maldives,20.0,26.37,12.0,54.0,96.0,96.0,96.0,92.0,26.39,95.2,0.28,Q4: Systemic Subordination

@@ -1,0 +1,8 @@
+topology,network_state,nodes,edges,fiedler_lambda_2,normalized_lambda_2,relaxation_proxy_inv_lambda_2
+Bangladesh_Trade_Investment_AI_Graph,State_0_Pre2025_Siloed,26,28,0.0173,0.051,57.8
+Bangladesh_Trade_Investment_AI_Graph,State_1_Dec2026_Actual,26,31,0.2303,0.2228,4.34
+Bangladesh_Trade_Investment_AI_Graph,State_2_2028_TADV_Target,26,47,0.7928,0.3227,1.26
+Dhaka_Chattogram_Spatial_Topology,Enclave_BHTPA_Parks,12,12,0.0231,0.0398,43.29
+Dhaka_Chattogram_Spatial_Topology,Permeable_City_AI_Lattice,12,27,0.5307,0.3647,1.88
+BBIN_4Country_Energy_Compute_Corridor,Dec2026_Saturated_Grid,8,8,0.0996,0.5295,10.04
+BBIN_4Country_Energy_Compute_Corridor,2029_Hydro_Compute_Sheaf,8,14,1.4113,0.6079,0.71

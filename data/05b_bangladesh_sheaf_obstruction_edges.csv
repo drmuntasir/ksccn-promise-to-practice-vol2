@@ -1,0 +1,8 @@
+edge_id,statutory_interface,obstruction_cluster,rotation_deg,dirichlet_energy,obstruction_share_pct
+1,InvestBD <-> BHTPA (Act 104/2026 exclusion),Investment_Park_Exclusion_Loop,35.0,0.015033,19.6
+2,BHTPA <-> BEPZA (Separate park/EPZ statutes),Investment_Park_Exclusion_Loop,20.0,0.015255,19.9
+3,BEPZA <-> BSW_NBR (Live BSW CLP link),Investment_Park_Exclusion_Loop,0.0,0.015033,19.6
+4,BSW_NBR <-> BB_FXTMS (EXP/CBMS manual seam),Trade_FX_Data_Seam,25.0,0.010475,13.6
+5,BB_FXTMS <-> NDMA (Data residency vs FX API),Trade_FX_Data_Seam,15.0,0.010244,13.3
+6,NDMA <-> InvestBD (PMO co-anchored),Trade_FX_Data_Seam,0.0,0.010475,13.6
+7,InvestBD <-> BSW_NBR (Live BSW link),Aligned_Interface,0.0,0.000317,0.4

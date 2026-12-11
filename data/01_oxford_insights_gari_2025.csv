@@ -1,0 +1,9 @@
+economy,global_rank_of_195,composite_score,policy_capacity_10pct,ai_infrastructure_25pct,governance_15pct,public_adoption_15pct,dev_diffusion_25pct,resilience_10pct,itu_gci_2024_tier,epistemic_source
+India,27,66.55,96.0,63.31,64.03,79.07,54.85,59.46,Tier 1 (Role-modelling),Audited_PDF
+Bangladesh,75,48.37,69.0,39.02,63.93,82.78,26.97,29.64,Tier 1 (Role-modelling),Audited_PDF
+Sri Lanka,80,45.6,72.5,44.09,56.63,43.99,33.31,39.09,Tier 2 (Advancing),Derived_From_PDF_Pillars
+Pakistan,81,45.38,61.5,41.23,61.25,36.51,36.95,50.21,Tier 1 (Role-modelling),Audited_PDF
+Bhutan,101,39.38,12.0,36.49,51.04,73.11,28.24,33.79,Tier 3 (Establishing),Derived_From_PDF_Pillars
+Nepal,106,38.5,49.5,,,,,,Tier 3 (Establishing),Audited_Composite_Only
+Maldives,143,26.37,8.0,,,,,,Tier 5 (Building),Implied_From_Vol1_Peer_Mean
+Afghanistan,188,15.72,0.0,,,,,,Tier 5 (Building),Audited_Composite_Only

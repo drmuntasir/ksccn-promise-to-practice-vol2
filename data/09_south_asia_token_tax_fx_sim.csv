@@ -1,0 +1,11 @@
+language,gpt4o_token_ratio,regional_slm_ratio,gpt4o_fx_bill_musd_yr,pure_token_tax_musd_yr,regional_slm_cost_musd_yr,fx_saved_musd_yr,benchmark_source
+Hindi (hin_Deva),1.57,1.31,5.65,2.05,0.66,4.99,"FLORES-200 2,009 sentences; Sarvam-30B/105B"
+Nepali (npi_Deva),1.62,1.53,5.83,2.23,0.77,5.06,"FLORES-200 2,009 sentences; Sarvam-30B/105B"
+Urdu (urd_Arab),1.66,1.53,5.98,2.38,0.77,5.2,"FLORES-200 2,009 sentences; Sarvam-30B/105B"
+Bengali (ben_Beng),1.72,1.21,6.19,2.59,0.61,5.58,"FLORES-200 2,009 sentences; Sarvam-30B/105B"
+Tamil (tam_Taml),1.98,1.47,7.13,3.53,0.74,6.39,"FLORES-200 2,009 sentences; Sarvam-30B/105B"
+Sinhala (sin_Sinh),2.76,1.65,9.94,6.34,0.83,9.1,FertiScope 50-sent FLORES-200; SinLlama adapted proxy
+Odia (ory_Orya),5.01,1.43,18.04,14.44,0.72,17.32,"FLORES-200 2,009 sentences; Sarvam-30B/105B"
+Santali (sat_Olck),13.72,1.81,49.39,45.79,0.91,48.48,"FLORES-200 2,009 sentences; Sarvam -86.8%"
+Dzongkha (dzo_Tibt),9.05,1.0,32.58,28.98,0.5,32.08,Wangchuk & Gonsalves 2025 NSL 0.1105 vs o200k_base
+Dhivehi (dv_Thaa),,,,,,,Excluded from FLORES-200; 90.6M-token CC-BY-4.0 HF corpus

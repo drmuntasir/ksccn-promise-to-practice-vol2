@@ -1,0 +1,7 @@
+economy,base_year,wbes_id,n_base,cati_recontact,fresh_topup,target_n,achieved_moe_pp,mde_binary_pp,frame_status
+Bangladesh,2022,BGD_2022_WBES_v01_M,998,650,100,750,2.86,13.6,Audited_Frame
+Pakistan,2022,PAK_2022_WBES_v01_M,1300,800,0,800,2.93,13.2,Audited_Frame
+Sri Lanka,2025,LKA_2025_WBES_v01_M,607,475,125,600,3.45,14.8,Audited_Frame
+Nepal,2023,NPL_2023_WBES_v01_M,582,420,50,470,3.28,16.7,Audited_Frame
+Bhutan,2024,BTN_2024_WBES_v01_M,155,125,175,300,4.04,18.7,Audited_Frame
+Maldives,2025,MDV_2025_WBES_v01_M,180,140,110,250,4.3,19.9,Planning_Assumption_N_Undisclosed

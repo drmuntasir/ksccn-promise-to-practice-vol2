@@ -1,0 +1,5 @@
+clusters_I,waves_T,obs_per_cluster_wave_m,total_N,icc,mde_hh_const_sd,mde_kenny_eti_tate_sd,variance_inflation_factor
+24,5,50,6000,0.05,0.126,0.192,2.33
+36,5,50,9000,0.05,0.103,0.157,2.33
+36,5,100,18000,0.05,0.073,0.115,2.44
+48,5,100,24000,0.05,0.064,0.099,2.44

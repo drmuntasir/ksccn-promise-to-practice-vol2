@@ -1,0 +1,5 @@
+shock_scenario,shifted_mu,shifted_sigma,fisher_rao_nats,eligibility_drop_pp,kill_switch_035_status
+Normal seasonal drift,0.08,1.02,0.084,2.37,PASS
+Moderate inflation shock,0.25,1.1,0.2734,6.09,PASS
+Severe flood/rural income shock,0.55,1.25,0.5807,10.81,TRIGGERED
+Extreme regime shift,1.0,1.45,0.9655,15.81,TRIGGERED
